@@ -105,15 +105,14 @@ flowchart LR
 
 ## 🏆 Verified Milestones & Honors
 
-* **Google Cloud AI Builder Cup 2026:** Official Submission for TraceOps SRE Engine (Enterprise Productivity Track).
-* **Google DeepMind x Cloud Startup Buildathon India 2026:** TraceOps AI Deterministic Circuit-Breaker.
-* **India Runs 2026:** Solo Finalist · Redrob AI × Hack2Skill Track 1 Data & AI Challenge.
-* **DTU SEVA First 2026:** Stage 2 National Prototype (`REG-004-OP`) for AeroBaori OS microclimate canopy.
-* **Google Fund My Crazy 2.0:** Top 50 National Recognition for AeroBaori OS climate tech.
-* **Google Gen AI Exchange:** Top National Submission for AI Trip Planner (Gemini orchestration + RAG).
-* **PyPI Package Author:** Published production package `video-mcp`.
+* **Google Cloud AI Builder Cup 2026 (Nov 2026):** Official Submission for TraceOps SRE Engine (Enterprise Productivity Track).
+* **Google Startup Buildathon (Nov 2026):** Google DeepMind x Cloud Startup Buildathon India 2026 for TraceOps AI Deterministic Circuit-Breaker.
+* **DTU SEVA First Innovation Challenge (Sep 2026):** Stage 2 National Prototype (`REG-004-OP`) for AeroBaori OS microclimate canopy.
+* **Unstop x LinkedIn Get Unstoppable (Oct 2026):** Active Ranked Competitor recognized for continuous technical milestones and autonomous project shipping.
+* **Google Fund My Crazy 2.0 (Sep 2026):** Top 50 National Recognition for AeroBaori OS climate tech concept.
+* **India Runs 2026 (Sep 2026):** Solo Finalist · Redrob AI × Hack2Skill Track 1 Data & AI Challenge.
 * **Handshake AI Fellow (Sep 2026–Present):** Benchmark and evaluation task designer for frontier lab partners.
-* **Academic Foundation:** MCA in CS/AI-ML (2024–26, RTU) · BCA in CS (2020–23, Singhania University).
+* **Academic Foundation:** MCA in CS/AI-ML (2024–26, RTU, 7.7 CGPA) · BCA in CS (2020–23, Singhania University, 7.0 CGPA).
 
 ---
 
