@@ -3,11 +3,11 @@
 # Yash Sharma
 ### AI/ML & Distributed Systems Engineer · TraceOps AI
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-yashsharma01.vercel.app-10B981?style=for-the-badge&logo=vercel&logoColor=white&labelColor=09090B)](https://yashsharma01.vercel.app)
-[![y-stack](https://img.shields.io/badge/y--stack-v1.0.0-3B82F6?style=for-the-badge&logo=github&logoColor=white&labelColor=09090B)](https://github.com/yashh-stack/y-stack)
-[![PyPI](https://img.shields.io/badge/PyPI-video--mcp-3B82F6?style=for-the-badge&logo=pypi&logoColor=white&labelColor=09090B)](https://pypi.org/project/video-mcp/)
-[![Cloud Run](https://img.shields.io/badge/Cloud%20Run-Deployed%20Engines-10B981?style=for-the-badge&logo=googlecloud&logoColor=white&labelColor=09090B)](https://traceops-ai-engine-5l2wymqnga-el.a.run.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yash%20Sharma-3B82F6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=09090B)](https://www.linkedin.com/in/yash-sharma-ai/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-yashsharma01.vercel.app-38BDF8?style=for-the-badge&logo=vercel&logoColor=white&labelColor=09090B)](https://yashsharma01.vercel.app)
+[![y-stack](https://img.shields.io/badge/y--stack-v1.0.0-38BDF8?style=for-the-badge&logo=github&logoColor=white&labelColor=09090B)](https://github.com/yashh-stack/y-stack)
+[![PyPI](https://img.shields.io/badge/PyPI-video--mcp-38BDF8?style=for-the-badge&logo=pypi&logoColor=white&labelColor=09090B)](https://pypi.org/project/video-mcp/)
+[![Cloud Run](https://img.shields.io/badge/Cloud%20Run-Deployed%20Engines-38BDF8?style=for-the-badge&logo=googlecloud&logoColor=white&labelColor=09090B)](https://traceops-ai-engine-5l2wymqnga-el.a.run.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yash%20Sharma-38BDF8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=09090B)](https://www.linkedin.com/in/yash-sharma-ai/)
 
 <p align="center">
   <b>Architecting deterministic runtime circuit-breakers for multi-agent systems, citation-gated hybrid retrieval, and verifiable evaluation harnesses.</b><br>
@@ -22,12 +22,12 @@
 
 | Metric / Boundary | Target System | Engineering Verification | Status |
 | :--- | :--- | :--- | :---: |
-| **`< 15ms` CPU Hot-Path** | **[TraceOps AI Engine](https://github.com/yashh-stack/traceops-ai)** | `7.11 ms` p95 CPU latency; `<0.35 ms` Tier-1 loop interception vs. `152 ms` GPU SLM baseline | ![Live](https://img.shields.io/badge/Live-Production-10B981?style=flat-square&labelColor=09090B) |
-| **`71.8s` vs `300s` SLA** | **[Redrob Ranker](https://github.com/yashh-stack/redrob-ranker)** | 100k JSONL candidates ranked in `71.8s` with `1.85 GB` RSS ceiling (Solo Finalist, India Runs 2026) | ![Finalist](https://img.shields.io/badge/Solo-Finalist-3B82F6?style=flat-square&labelColor=09090B) |
-| **`-16.0°C` Modeled $T_{mrt}$** | **[AeroBaori OS](https://huggingface.co/spaces/Yashsh101/baori-parasol)** | Baori thermodynamic energy solver with SHT31 Stull wet-bulb gating (SEVA First '26 & Google Top 50) | ![National](https://img.shields.io/badge/National-Prototype-10B981?style=flat-square&labelColor=09090B) |
-| **`93%+` Macro F1** | **[Customer Inquiry NLP](https://github.com/yashh-stack/customer-inquiry-classifier)** | 7-class calibrated support-ticket classifier with automated confidence queue routing | ![Live](https://img.shields.io/badge/Production-Calibrated-10B981?style=flat-square&labelColor=09090B) |
-| **`100%` Citation Gating** | **[TraceRAG Platform](https://github.com/yashh-stack/trace-rag)** | Hybrid BM25 + pgvector (HNSW) retrieval with ACL filtering and strict `no_answer` fallback | ![Live](https://img.shields.io/badge/Verified-Citation--Gated-3B82F6?style=flat-square&labelColor=09090B) |
-| **`Published PyPI Engine`** | **[video-mcp](https://pypi.org/project/video-mcp/)** | Native Model Context Protocol server orchestrating Kling AI, ElevenLabs, Hailuo, and Veo | ![PyPI](https://img.shields.io/badge/PyPI-v0.1.1-3B82F6?style=flat-square&labelColor=09090B) |
+| **`< 15ms` CPU Hot-Path** | **[TraceOps AI Engine](https://github.com/yashh-stack/traceops-ai)** | `7.11 ms` p95 CPU latency; `<0.35 ms` Tier-1 loop interception vs. `152 ms` GPU SLM baseline | ![Live](https://img.shields.io/badge/Live-Production-38BDF8?style=flat-square&labelColor=09090B) |
+| **`71.8s` vs `300s` SLA** | **[Redrob Ranker](https://github.com/yashh-stack/redrob-ranker)** | 100k JSONL candidates ranked in `71.8s` with `1.85 GB` RSS ceiling (Solo Finalist, India Runs 2026) | ![Finalist](https://img.shields.io/badge/Solo-Finalist-38BDF8?style=flat-square&labelColor=09090B) |
+| **`-16.0°C` Modeled $T_{mrt}$** | **[AeroBaori OS](https://huggingface.co/spaces/Yashsh101/baori-parasol)** | Baori thermodynamic energy solver with SHT31 Stull wet-bulb gating (SEVA First '26 & Google Top 50) | ![National](https://img.shields.io/badge/National-Prototype-38BDF8?style=flat-square&labelColor=09090B) |
+| **`93%+` Macro F1** | **[Customer Inquiry NLP](https://github.com/yashh-stack/customer-inquiry-classifier)** | 7-class calibrated support-ticket classifier with automated confidence queue routing | ![Live](https://img.shields.io/badge/Production-Calibrated-38BDF8?style=flat-square&labelColor=09090B) |
+| **`100%` Citation Gating** | **[TraceRAG Platform](https://github.com/yashh-stack/trace-rag)** | Hybrid BM25 + pgvector (HNSW) retrieval with ACL filtering and strict `no_answer` fallback | ![Live](https://img.shields.io/badge/Verified-Citation--Gated-38BDF8?style=flat-square&labelColor=09090B) |
+| **`Published PyPI Engine`** | **[video-mcp](https://pypi.org/project/video-mcp/)** | Native Model Context Protocol server orchestrating Kling AI, ElevenLabs, Hailuo, and Veo | ![PyPI](https://img.shields.io/badge/PyPI-v0.1.1-38BDF8?style=flat-square&labelColor=09090B) |
 
 ---
 
