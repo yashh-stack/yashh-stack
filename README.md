@@ -95,6 +95,30 @@ flowchart LR
 * Production MCP server enabling Claude Desktop and Gemini CLI agents to script, voice, animate, and composite vertical reels in a single prompt across Kling AI, ElevenLabs, Hailuo, and Google Veo.
 * **Distribution:** [pypi.org/project/video-mcp](https://pypi.org/project/video-mcp/) · `pip install video-mcp`
 
+### 6. [CaseOps Escalation System](https://github.com/yashh-stack/caseops-escalation-system)
+> **Evidence-Grounded Statutory Escalation Platform for Digital Financial Fraud in India**
+* Resolves India's 1.1M annual financial cyber fraud reporting crisis: SHA-256 tamper-evident evidence chains, DPDP Act 2023 PII redactor (Aadhaar, PAN, Card, UPI), 30-day RBI Ombudsman statutory SLA tracker, and session-proof grievance dossier builder (22/22 tests passing).
+* **Stack:** `TypeScript` · `PostgreSQL / Supabase RLS` · `Node.js` · `Vite`
+
+### 7. [TraceOps SRE Engine](https://github.com/yashh-stack/traceops-sre-engine)
+> **Autonomous Multimodal SRE & Incident Intelligence Engine on Google Cloud Run**
+* Official submission for **Google Cloud AI Builder Cup 2026** (Enterprise Productivity Track). Dual-engine reliability: suppresses 74% of healthy telemetry noise, escalating verified incidents to Gemini 1.5 Pro for automated runbook correlation.
+* **Stack:** `FastAPI` · `Gemini 1.5 Pro` · `Cloud Trace` · `Cloud Firestore` · `Cloud Run`
+
+---
+
+## 🏆 Honors & Verified Milestones
+
+* **Google Startup Buildathon (Nov 2026):** Built TraceOps AI Engine, a deterministic sub-15ms non-autoregressive CPU circuit-breaker for LLM runtimes (Google DeepMind × Cloud India 2026).
+* **Google Cloud AI Builder Cup 2026 (Oct 2026):** Official Submission for TraceOps Multimodal SRE Engine (Enterprise Productivity & Future of Work track) on Cloud Run.
+* **Get Unstoppable on LinkedIn (Oct 2026):** Active Ranked Competitor (Unstop × LinkedIn) recognized nationwide for continuous engineering milestones and autonomous system delivery.
+* **DTU SEVA First Innovation Challenge (Sep 2026):** Stage 2 National Prototype (`REG-004-OP`) & Google "Fund My Crazy Idea" 2.0 Top 50 recognition for AeroBaori OS microclimate canopy.
+* **India Runs 2026 (Sep 2026):** Solo Finalist · Redrob AI × Hack2Skill Track 1 Data & AI Challenge (RedRob Ranker: 71.8s vs 300s SLA, 4.1x speedup on CPU).
+* **Google Gen AI Exchange:** Top National Submission for AI Trip Planner (Gemini orchestration + RAG).
+* **PyPI Package Author:** Published production package `video-mcp` for agentic video workflows.
+* **Handshake AI Fellow (Sep 2026–Present):** Benchmark and evaluation task designer for frontier lab partners.
+* **Academic Foundation:** MCA in Computer Science, 7.7 CGPA (2024–26, RTU) · BCA in Computer Science, 7.0 CGPA (2020–23, Singhania University).
+
 ---
 
 ## 🛠️ Canonical Engineering Stack
