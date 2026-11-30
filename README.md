@@ -107,20 +107,6 @@ flowchart LR
 
 ---
 
-## 🏆 Honors & Verified Milestones
-
-* **Google Startup Buildathon (Nov 2026):** Built TraceOps AI Engine, a deterministic sub-15ms non-autoregressive CPU circuit-breaker for LLM runtimes (Google DeepMind × Cloud India 2026).
-* **Google Cloud AI Builder Cup 2026 (Oct 2026):** Official Submission for TraceOps Multimodal SRE Engine (Enterprise Productivity & Future of Work track) on Cloud Run.
-* **Get Unstoppable on LinkedIn (Oct 2026):** Active Ranked Competitor (Unstop × LinkedIn) recognized nationwide for continuous engineering milestones and autonomous system delivery.
-* **DTU SEVA First Innovation Challenge (Sep 2026):** Stage 2 National Prototype (`REG-004-OP`) & Google "Fund My Crazy Idea" 2.0 Top 50 recognition for AeroBaori OS microclimate canopy.
-* **India Runs 2026 (Sep 2026):** Solo Finalist · Redrob AI × Hack2Skill Track 1 Data & AI Challenge (RedRob Ranker: 71.8s vs 300s SLA, 4.1x speedup on CPU).
-* **Google Gen AI Exchange:** Top National Submission for AI Trip Planner (Gemini orchestration + RAG).
-* **PyPI Package Author:** Published production package `video-mcp` for agentic video workflows.
-* **Handshake AI Fellow (Sep 2026–Present):** Benchmark and evaluation task designer for frontier lab partners.
-* **Academic Foundation:** MCA in Computer Science (2024–26, RTU) · BCA in Computer Science (2020–23, Singhania University).
-
----
-
 ## 🛠️ Canonical Engineering Stack
 
 ```text
