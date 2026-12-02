@@ -35,29 +35,29 @@
 
 ```mermaid
 flowchart LR
-    subgraph HotPath ["1. Synchronous Runtime Hot-Path (<15ms SLO)"]
-        REQ["Agent Action Request"] --> VAL["Pydantic V2 Schema Validation (<0.45ms)"]
-        VAL --> SM{"Circuit State"}
-        SM -- "SHADOW" --> PASS["Pass-Through & Async Tap"]
-        SM -- "ENFORCE" --> CB{"Tier-1 Interception (<0.35ms)"}
-        CB -- "Invariant Valid" --> EXEC["Dispatch Tool Execution"]
-        CB -- "Loop / Policy Breach" --> TRIP["Trip Circuit & Emit Fallback"]
+    subgraph HotPath [1. Synchronous Runtime Hot-Path]
+        REQ[Agent Action Request] --> VAL[Pydantic V2 Validation]
+        VAL --> SM{Circuit State}
+        SM -- SHADOW --> PASS[Pass-Through & Async Tap]
+        SM -- ENFORCE --> CB{Tier-1 Interception}
+        CB -- Invariant Valid --> EXEC[Dispatch Tool Execution]
+        CB -- Policy Breach --> TRIP[Trip Circuit & Emit Fallback]
     end
 
-    subgraph ColdPath ["2. Asynchronous SRE Telemetry & Evals"]
-        PASS -.-> OT["OTel Trace Buffer"]
+    subgraph ColdPath [2. Asynchronous SRE Telemetry & Evals]
+        PASS -.-> OT[OTel Trace Buffer]
         TRIP -.-> OT
-        OT --> BG["Async Celery/Worker Queue"]
-        BG --> EVAL["Tier-3 Gemini Flash Eval & Langfuse Span Audit"]
+        OT --> BG[Async Worker Queue]
+        BG --> EVAL[Tier-3 Gemini Flash Eval & Langfuse Audit]
     end
 
-    subgraph Retrieval ["3. Citation-Gated Hybrid Retrieval"]
-        Q["User Query"] --> HYB["BM25 (Sparse) + pgvector (Dense)"]
-        HYB --> RRF["Reciprocal Rank Fusion (k=60)"]
-        RRF --> CE["Cross-Encoder Neural Rerank"]
-        CE --> GATE{"Citation Grounding Check"}
-        GATE -- "Sufficient Evidence" --> CITED["Verified Context [S1, S2]"]
-        GATE -- "Uncertain Evidence" --> NOANS["Deterministic no_answer State"]
+    subgraph Retrieval [3. Citation-Gated Hybrid Retrieval]
+        Q[User Query] --> HYB[BM25 Sparse + pgvector Dense]
+        HYB --> RRF[Reciprocal Rank Fusion k=60]
+        RRF --> CE[Cross-Encoder Neural Rerank]
+        CE --> GATE{Citation Grounding Check}
+        GATE -- Sufficient Evidence --> CITED[Verified Context S1 S2]
+        GATE -- Uncertain Evidence --> NOANS[Deterministic no_answer State]
     end
 ```
 
@@ -80,7 +80,7 @@ flowchart LR
 
 ### 3. [AeroBaori OS](https://huggingface.co/spaces/Yashsh101/baori-parasol)
 > **Zero-Grid Passive Urban Cooling Canopy — DTU SEVA First 2026 & Google Top 50**
-* Autonomous evaporative microclimate parasol pairing Rajasthani Baori stepwell convective downdrafts with deterministic thermodynamic energy solvers (`R_n - G = H + \lambda E`) and dual SHT31 Stull wet-bulb lockout fail-safes.
+* Autonomous evaporative microclimate parasol pairing Rajasthani Baori stepwell convective downdrafts with deterministic thermodynamic energy solvers ($R_n - G = H + \lambda E$) and dual SHT31 Stull wet-bulb lockout fail-safes.
 * **Socioeconomic Velocity:** Prototype BoM sub-₹3,500; amortizes in **11 working days** based on ₹300/day preserved street vendor income.
 * **Stack:** `Python` · `Gradio` · `OpenSCAD` · `ESP32 / FreeRTOS` · `Hugging Face Spaces`
 
