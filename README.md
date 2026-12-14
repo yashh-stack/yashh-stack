@@ -23,7 +23,7 @@
 | Metric / Boundary | Target System | Engineering Verification | Live Proof |
 | :--- | :--- | :--- | :---: |
 | **`7.11 ms` p95 CPU** | **[TraceOps AI](https://github.com/yashh-stack/traceops-ai)** | `<0.35 ms` Tier-1 loop interception vs. `152 ms` GPU SLM baseline (`<15ms` SLO) | [Cloud Run](https://traceops-ai-engine-5l2wymqnga-el.a.run.app) |
-| **`10/10` + `7/7` Tests** | **[CaseOps Escalation System](https://github.com/yashh-stack/caseops-escalation-system)** | SHA-256 evidence vaults, DPDP PII redactor, 30-day RBI SLA, zero-500 fallback | [GitHub](https://github.com/yashh-stack/caseops-escalation-system) |
+| **`10/10` + `7/7` Tests** | **[CaseOps Escalation System](https://github.com/yashh-stack/caseops-escalation-system)** | SHA-256 evidence vaults, DPDP PII redactor, 30-day RBI SLA, zero-500 fallback | [Live](https://caseops-escalation-system-5l2wymqnga-el.a.run.app/) · [GitHub](https://github.com/yashh-stack/caseops-escalation-system) |
 | **`100%` Citation Gating** | **[Trace-RAG](https://github.com/yashh-stack/trace-rag)** | BM25 + `pgvector` HNSW + RRF (`k=60`) + ACLs + deterministic `no_answer` | [Vercel UI](https://frontend-theta-weld-99.vercel.app) |
 | **`71.8s` vs `300s` SLA** | **[RedRob Ranker](https://github.com/yashh-stack/redrob-ranker)** | 100k JSONL candidates in `71.8s` (`1.85 GB` RSS ceiling; Solo Finalist '26) | [Cloud Run API](https://redrob-ranker-599823169215.asia-south1.run.app/docs) |
 | **`-74%` Token Burn** | **[TraceOps SRE Engine](https://github.com/yashh-stack/traceops-sre-engine)** | `8.01 ms` p95 CPU guard filtering healthy OTel spans before Gemini 1.5 Pro | [Cloud Run](https://traceops-sre-engine-5l2wymqnga-uc.a.run.app/) |
@@ -45,7 +45,7 @@
 * **Failure Mode:** Digital financial fraud victims face fragmented evidence, DPDP PII exposure, missed 30-day RBI Ombudsman SLAs, and 500 errors when backends drop.
 * **Architectural Bet:** SHA-256 tamper-evident evidence vaults, DPDP Act 2023 PII redactor, 30-day RBI SLA tracker, Supabase RLS, and deterministic in-memory sample fallback on `503`.
 * **Verified Benchmark:** `10/10` Vitest frontend tests + `7/7` Pytest backend security boundary tests passing; zero-500 offline resilience.
-* **Live Proof:** [GitHub](https://github.com/yashh-stack/caseops-escalation-system)
+* **Live Proof:** [Cloud Run](https://caseops-escalation-system-5l2wymqnga-el.a.run.app/) · [GitHub](https://github.com/yashh-stack/caseops-escalation-system)
 
 ### 3. Trace-RAG
 * **Failure Mode:** Enterprise RAG pipelines hallucinate ungrounded claims or leak cross-tenant context when dense-only search lacks lexical precision and ACLs.
