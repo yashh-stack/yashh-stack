@@ -22,6 +22,7 @@
 | **[Trace-RAG](https://github.com/yashh-stack/trace-rag)** | Citation-Gated RAG | Hybrid BM25 + `pgvector` (HNSW) · ACL isolation · `100%` `no_answer` gate | [Vercel](https://trace-rag-system-yashsh101s-projects.vercel.app) |
 | **[RedRob Ranker](https://github.com/yashh-stack/redrob-ranker)** | CPU Candidate Reranker | `100k` JSONL ranked in `71.8s` on CPU (vs. `300s` SLA) · `1.85 GB` RSS | [Vercel](https://redrob-ranker-delta.vercel.app) |
 | **[video-mcp](https://github.com/yashh-stack/video-mcp)** | Multimodal MCP Server | `pip install video-mcp` unifying Kling, ElevenLabs, Hailuo, Veo | [PyPI](https://pypi.org/project/video-mcp/) |
+| **[Topic Modeling](https://github.com/yashh-stack/document-clustering-topic-modeling)** | Unsupervised NLP | TF-IDF, KMeans, LDA across 50k+ records (`90%` accuracy, `40%` triage reduction) | [Cloud Run](https://document-clustering-topic-modeling-599823169215.asia-south1.run.app/) |
 | **[y-stack](https://github.com/yashh-stack/y-stack)** | Agentic Skill Controller | 4-tier zero-touch skill router + `web-scraper` v3.0 (`3/3` pytest) | — |
 
 ---
