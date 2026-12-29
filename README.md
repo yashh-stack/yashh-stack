@@ -32,6 +32,7 @@ flowchart LR
 
 | System | Role | Verified Benchmark | Live |
 | :--- | :--- | :--- | :---: |
+| **[Tomato AI Platform](https://github.com/yashh-stack/tomato-ai-platform)** | India AI Open Gateway | `14.76 ms` 384-dim ONNX cache · EN/HI Verhoeff PII · Redis Lua `micro_inr` · FastMCP | [Control Plane](https://web-five-ruddy-46.vercel.app) · [API](https://tomato-gateway-261859968043.asia-south1.run.app/health?deep=true) |
 | **[TraceOps AI](https://github.com/yashh-stack/traceops-ai)** | Runtime Circuit-Breaker | `0.0267 ms` loop guard · `4.73 ms p95` (`2.77 ms p50`) pgvector drift · `0 ms` OTLP · `<15 ms` SLO | [Cloud Run](https://traceops-ai-engine-5l2wymqnga-el.a.run.app/) |
 | **[CaseOps](https://github.com/yashh-stack/caseops-escalation-system)** | Statutory Evidence Vault | SHA-256 chain · DPDP PII redactor · `10/10` vitest · `7/7` pytest · `0` RLS errors | [Cloud Run](https://caseops-escalation-system-5l2wymqnga-el.a.run.app/) |
 | **[Trace-RAG](https://github.com/yashh-stack/trace-rag)** | Citation-Gated RAG | Hybrid BM25 + `pgvector` (HNSW) · ACL isolation · `100%` `no_answer` gate | [Vercel](https://trace-rag-system-yashsh101s-projects.vercel.app) |
@@ -43,7 +44,7 @@ flowchart LR
 
 ## Startup Momentum & National Recognitions
 
-- **India AI Open:** Submitted deterministic AI runtime control plane (`TraceOps AI`) + citation-gated hybrid retrieval (`Trace-RAG`).
+- **India AI Open:** Built **Tomato AI Platform** — deterministic LLM gateway, 384-dim ONNX semantic cache (`14.76 ms` warm), EN/HI Verhoeff PII guardrails, Redis Lua `micro_inr` billing, and FastMCP server.
 - **DTU SEVA First 2026:** Stage 2 National Prototype (`REG-004-OP`) & **Google "Fund My Crazy Idea" 2.0 Top 50** for *AeroBaori OS* (`-16.0°C` modeled $T_{mrt}$, 11-day payback).
 - **India Runs 2026 (RedRob AI × Hack2Skill):** Solo Finalist (`RedRob Ranker`, `71.8s` vs `300s` SLA).
 - **Google Cloud AI Builder Cup 2026:** Official submission for *TraceOps SRE Engine* (`74%` telemetry noise suppression).
