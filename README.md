@@ -28,16 +28,23 @@ flowchart LR
 
 ---
 
-## Systems Telemetry Matrix
+## Flagship Projects
 
 | System | Role | Verified Benchmark | Status | Live |
 | :--- | :--- | :--- | :---: | :---: |
 | **[TraceOps AI](https://github.com/yashh-stack/traceops-ai)** | Runtime Circuit-Breaker | `0.0267 ms` loop guard · `4.73 ms p95` (`2.77 ms p50`) pgvector drift · `0 ms` OTLP · `<15 ms` SLO | `deployed` | [Cloud Run](https://traceops-ai-engine-5l2wymqnga-el.a.run.app/) |
-| **[AeroBaori OS](https://huggingface.co/spaces/Yashsh101/baori-parasol)** | Urban Microclimate System | `-16.0°C` modeled $T_{mrt}$ · Stull wet-bulb ESP32/SHT31 gating · 11-day payback | `finalist` | [HF Space](https://huggingface.co/spaces/Yashsh101/baori-parasol) |
+| **[AeroBaori OS](https://huggingface.co/spaces/Yashsh101/baori-parasol)** | Urban Microclimate System | `-16.0°C` modeled $T_{mrt}$ · Stull wet-bulb ESP32/SHT31 gating · 11-day payback | `Top 50 Shortlisted` | [HF Space](https://huggingface.co/spaces/Yashsh101/baori-parasol) |
 | **[Tomato AI Platform](https://github.com/yashh-stack/tomato-ai-platform)** | India AI Open Gateway | `14.76 ms` 384-dim ONNX cache · EN/HI Verhoeff PII · Redis Lua `micro_inr` · FastMCP | `deployed` | [Control Plane](https://web-five-ruddy-46.vercel.app) · [API](https://tomato-gateway-261859968043.asia-south1.run.app/health?deep=true) |
 | **[CaseOps](https://github.com/yashh-stack/caseops-escalation-system)** | Statutory Evidence Vault | SHA-256 chain · DPDP PII redactor · `10/10` vitest · `7/7` pytest · `0` RLS errors | `deployed` | [Cloud Run](https://caseops-escalation-system-5l2wymqnga-el.a.run.app/) |
 | **[Trace-RAG](https://github.com/yashh-stack/trace-rag)** | Citation-Gated RAG | Hybrid BM25 + `pgvector` (HNSW) · ACL isolation · `100%` `no_answer` gate | `deployed` | [Vercel](https://trace-rag-system-yashsh101s-projects.vercel.app) |
 | **[RedRob Ranker](https://github.com/yashh-stack/redrob-ranker)** | CPU Candidate Reranker | `100k` JSONL ranked in `71.8s` on CPU (`4.1x` vs `300s` SLA) · `1.85 GB` RSS | `finalist` | [Vercel](https://redrob-ranker-delta.vercel.app) |
+
+---
+
+## Secondary Projects
+
+| System | Role | Verified Benchmark | Status | Live |
+| :--- | :--- | :--- | :---: | :---: |
 | **[video-mcp](https://github.com/yashh-stack/video-mcp)** | Multimodal MCP Server | `pip install video-mcp` unifying Kling, ElevenLabs, Hailuo, Veo | `deployed` | [PyPI](https://pypi.org/project/video-mcp/) |
 | **[y-stack](https://github.com/yashh-stack/y-stack)** | Agentic Skill Controller | 4-tier zero-touch skill router + `web-scraper` v3.0 (`3/3` pytest) | `built` | [GitHub](https://github.com/yashh-stack/y-stack) |
 
@@ -46,7 +53,7 @@ flowchart LR
 ## Startup Momentum & National Recognitions
 
 - **India AI Open (`deployed`):** Built **Tomato AI Platform** — deterministic LLM gateway, 384-dim ONNX semantic cache (`14.76 ms` warm), EN/HI Verhoeff PII guardrails, Redis Lua `micro_inr` billing, and FastMCP server.
-- **DTU SEVA First 2026 (`prototype`) & Google "Fund My Crazy Idea" 2.0 (`finalist`):** Top 50 national recognition for *AeroBaori OS* (`-16.0°C` modeled $T_{mrt}$, 11-day payback).
+- **DTU SEVA First 2026 (`prototype`) & Google "Fund My Crazy Idea" 2.0 (`Top 50 Shortlisted`):** Top 50 national recognition for *AeroBaori OS* (`-16.0°C` modeled $T_{mrt}$, 11-day payback).
 - **India Runs 2026 (`finalist`):** Solo Finalist in RedRob AI × Hack2Skill Track 1 (*RedRob Ranker*, `71.8s` vs `300s` SLA).
 - **Google Cloud AI Builder Cup 2026 (`deployed`):** Official submission for *TraceOps SRE Engine* (`74%` telemetry noise suppression).
 
